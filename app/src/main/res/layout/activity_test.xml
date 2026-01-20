@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="#F5F5F5">
+
+    <TextView
+        android:id="@+id/titleText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="测试页面 - 诊断工具"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#2196F3"
+        android:layout_marginBottom="32dp"/>
+
+    <TextView
+        android:id="@+id/statusText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="状态：等待测试..."
+        android:textSize="16sp"
+        android:lineSpacingExtra="4dp"
+        android:padding="16dp"
+        android:background="#FFFFFF"
+        android:elevation="4dp"
+        android:layout_marginBottom="24dp"/>
+
+    <Button
+        android:id="@+id/testFirebaseBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="测试Firebase连接"
+        android:layout_marginBottom="12dp"
+        android:backgroundTint="#4CAF50"/>
+
+    <Button
+        android:id="@+id/testNetworkBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="测试网络连接"
+        android:layout_marginBottom="12dp"
+        android:backgroundTint="#2196F3"/>
+
+    <Button
+        android:id="@+id/testActivityBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="测试Activity跳转"
+        android:layout_marginBottom="12dp"
+        android:backgroundTint="#FF9800"/>
+
+    <Button
+        android:id="@+id/backBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="返回登录页面"
+        android:backgroundTint="#F44336"/>
+
+</LinearLayout>

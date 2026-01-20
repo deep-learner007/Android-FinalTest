@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 已存在的字符串 -->
+    <string name="app_name">校园二手书</string>
+    <string name="title_activity_login">登录</string>
+    <string name="prompt_email">邮箱</string>
+    <string name="prompt_password">密码</string>
+    <string name="action_sign_in">登录或注册</string>
+    <string name="action_sign_in_short">登录</string>
+    <string name="welcome">欢迎！</string>
+    <string name="invalid_username">用户名无效</string>
+    <string name="invalid_password">密码长度必须大于5位</string>
+    <string name="login_failed">登录失败</string>
+    <string name="hint_register_email">请输入您的VES邮箱地址</string>
+    <string name="hint_full_name">请输入您的全名</string>
+    <string name="hint_enter_password">请输入密码</string>
+    <string name="hint_confirm_password">请确认密码</string>
+    <string name="button_register">注册</string>
+    <string name="text_already_have_account">已有账户？在此登录。</string>
+    <string name="hint_qq_email">请输入QQ邮箱</string>
+    <string name="error_not_qq_email">请使用QQ邮箱注册</string>
+    <string name="error_invalid_email">邮箱格式无效</string>
+    <string name="error_email_required">邮箱不能为空</string>
+    <string name="error_name_required">姓名不能为空</string>
+    <string name="error_password_required">密码不能为空</string>
+    <string name="error_password_mismatch">两次输入的密码不一致</string>
+    <string name="welcome_aboard">欢迎加入！%1$s</string>
+
+    <!-- Dashboard仪表板 -->
+    <string name="welcome_user">欢迎使用校园二手书</string>
+    <string name="go_to_filter_page">开始浏览/发布</string>
+    <string name="logout">退出登录</string>
+
+    <!-- 专业选择（必须与FilterBranch.java中的一致） -->
+    <string name="select_branch">选择专业</string>
+    <string name="computer_science">计算机科学</string>
+    <string name="information_tech">信息技术</string>
+    <string name="ai_data_science">人工智能与数据科学</string>
+    <string name="electronics_telecom">电子与通信工程</string>
+    <string name="electrical">电气工程</string>
+    <string name="mechanical">机械工程</string>
+    <string name="instrumentation">仪器科学与工程</string>
+
+    <!-- 学期选择 -->
+    <string name="select_semester">请选择学期</string>
+    <string name="semester_1">第一学期</string>
+    <string name="semester_2">第二学期</string>
+    <string name="semester_3">第三学期</string>
+    <string name="semester_4">第四学期</string>
+    <string name="semester_5">第五学期</string>
+    <string name="semester_6">第六学期</string>
+    <string name="semester_7">第七学期</string>
+    <string name="semester_8">第八学期</string>
+
+    <!-- 卖家页面 -->
+    <string name="fill_book_details">请填写书籍详细信息</string>
+    <string name="hint_book_name">请输入书籍名称</string>
+    <string name="hint_author_publication">请输入作者/出版社</string>
+    <string name="hint_seller_name">请输入您的姓名</string>
+    <string name="hint_contact_details">请输入联系方式</string>
+    <string name="hint_selling_price">请输入售价</string>
+    <string name="submit">提交</string>
+
+    <!-- 商品详情页面 -->
+    <string name="product_display">商品详情</string>
+    <string name="book_name">书籍名称</string>
+    <string name="author_publication">作者/出版社</string>
+    <string name="seller_name">卖家姓名</string>
+    <string name="seller_contact">联系方式</string>
+    <string name="price">价格</string>
+
+    <!-- 上传图片页面 -->
+    <string name="upload_book_image">上传书籍图片</string>
+    <string name="select_image">选择图片</string>
+    <string name="upload">上传</string>
+
+    <!-- 通用 -->
+    <string name="back">返回</string>
+    <string name="back_button_desc">返回按钮</string>
+    <string name="next">下一步</string>
+    <string name="cancel">取消</string>
+    <string name="save">保存</string>
+    <string name="edit">编辑</string>
+    <string name="delete">删除</string>
+    <string name="search">搜索</string>
+    <string name="filter">筛选</string>
+    <string name="loading">加载中...</string>
+    <string name="success">成功</string>
+    <string name="error">错误</string>
+    <string name="no_data">暂无数据</string>
+    
+    <!-- 登录页面新增 -->
+    <string name="welcome_back">欢迎回来</string>
+    <string name="login_subtitle">请登录您的账户</string>
+    <string name="register_prompt">还没有账户？立即注册</string>
+    <string name="copyright_text">© 2024 校园二手书交易平台</string>
+    
+    <!-- 注册页面新增 -->
+    <string name="create_account">创建账户</string>
+    <string name="register_subtitle">填写信息开始使用</string>
+
+    <string name="select_identity">请选择您的身份以继续</string>
+    <string name="buyer">买家</string>
+    <string name="or">或</string>
+    <string name="seller">卖家</string>
+    <string name="book_list">书籍列表</string>
+    <string name="current_course">当前课程</string>
+    <string name="contact_seller">联系卖家</string>
+    <string name="book_image_desc">书籍图片</string>
+
+</resources>

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 书籍类型 -->
+    <string-array name="book_types">
+        <item>请选择书籍类型</item>
+        <item>教材</item>
+        <item>参考书</item>
+        <item>课外书</item>
+        <item>考试用书</item>
+        <item>小说</item>
+        <item>工具书</item>
+        <item>其他</item>
+    </string-array>
+
+    <!-- 学期 -->
+    <string-array name="semesters">
+        <item>请选择适用学期</item>
+        <item>第一学期</item>
+        <item>第二学期</item>
+        <item>第三学期</item>
+        <item>第四学期</item>
+        <item>第五学期</item>
+        <item>第六学期</item>
+        <item>第七学期</item>
+        <item>第八学期</item>
+        <item>通用</item>
+    </string-array>
+
+    <!-- 专业 -->
+    <string-array name="branches">
+        <item>计算机科学</item>
+        <item>软件工程</item>
+        <item>电子信息工程</item>
+        <item>机械工程</item>
+        <item>土木工程</item>
+        <item>工商管理</item>
+        <item>金融学</item>
+        <item>英语</item>
+        <item>数学</item>
+        <item>物理学</item>
+        <item>化学</item>
+        <item>医学</item>
+        <item>法学</item>
+        <item>艺术设计</item>
+        <item>通用</item>
+    </string-array>
+
+    <!-- 新旧程度 -->
+    <string-array name="conditions">
+        <item>请选择新旧程度</item>
+        <item>全新</item>
+        <item>九成新</item>
+        <item>八成新</item>
+        <item>七成新</item>
+        <item>六成新</item>
+        <item>五成新</item>
+    </string-array>
+    
+    <!-- 出售状态 -->
+    <string-array name="sold_status">
+        <item>待出售</item>
+        <item>已出售</item>
+    </string-array>
+
+    <string-array name="order_status_filter">
+        <item>全部状态</item>
+        <item>待支付</item>
+        <item>已支付</item>
+        <item>配送中</item>
+        <item>已完成</item>
+        <item>已取消</item>
+    </string-array>
+
+    <string-array name="order_time_filter">
+        <item>全部时间</item>
+        <item>近7天</item>
+        <item>近30天</item>
+    </string-array>
+</resources>
